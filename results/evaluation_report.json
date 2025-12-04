@@ -1,0 +1,93 @@
+{
+  "dataset_info": {
+    "num_documents": 2692,
+    "vocab_size": 40326,
+    "avg_doc_length": 189.5063150074294
+  },
+  "method_comparison": {
+    "boolean": {
+      "method": "boolean",
+      "num_queries": 10,
+      "mean_average_precision": 0.10140572390572392,
+      "avg_query_time_ms": 9.341049194335938,
+      "median_query_time_ms": 0.28073787689208984,
+      "max_query_time_ms": 66.99037551879883,
+      "min_query_time_ms": 0.0,
+      "avg_P@5": 0.06000000000000001,
+      "avg_R@5": 0.11666666666666665,
+      "avg_F1@5": 0.07857142857142858,
+      "avg_P@10": 0.07,
+      "avg_R@10": 0.33333333333333337,
+      "avg_F1@10": 0.11305361305361306,
+      "avg_P@20": 0.045,
+      "avg_R@20": 0.4,
+      "avg_F1@20": 0.07987954074910598
+    },
+    "tfidf": {
+      "method": "tfidf",
+      "num_queries": 10,
+      "mean_average_precision": 0.42271825396825397,
+      "avg_query_time_ms": 11.867952346801758,
+      "median_query_time_ms": 11.699199676513672,
+      "max_query_time_ms": 17.03810691833496,
+      "min_query_time_ms": 7.02667236328125,
+      "avg_P@5": 0.26,
+      "avg_R@5": 0.4333333333333333,
+      "avg_F1@5": 0.325,
+      "avg_P@10": 0.19,
+      "avg_R@10": 0.7,
+      "avg_F1@10": 0.29510489510489507,
+      "avg_P@20": 0.11499999999999999,
+      "avg_R@20": 0.8666666666666666,
+      "avg_F1@20": 0.2016186711838886
+    },
+    "bm25": {
+      "method": "bm25",
+      "num_queries": 10,
+      "mean_average_precision": 0.7388888888888889,
+      "avg_query_time_ms": 4.765057563781738,
+      "median_query_time_ms": 5.065321922302246,
+      "max_query_time_ms": 6.525278091430664,
+      "min_query_time_ms": 2.2983551025390625,
+      "avg_P@5": 0.48,
+      "avg_R@5": 0.9,
+      "avg_F1@5": 0.6154761904761903,
+      "avg_P@10": 0.24,
+      "avg_R@10": 0.9,
+      "avg_F1@10": 0.3745920745920746,
+      "avg_P@20": 0.12,
+      "avg_R@20": 0.9,
+      "avg_F1@20": 0.21031432335780162
+    },
+    "hybrid": {
+      "method": "hybrid",
+      "num_queries": 10,
+      "mean_average_precision": 0.4776129426129426,
+      "avg_query_time_ms": 18.92220973968506,
+      "median_query_time_ms": 19.0584659576416,
+      "max_query_time_ms": 21.910905838012695,
+      "min_query_time_ms": 15.392065048217773,
+      "avg_P@5": 0.31999999999999995,
+      "avg_R@5": 0.55,
+      "avg_F1@5": 0.40357142857142847,
+      "avg_P@10": 0.22999999999999998,
+      "avg_R@10": 0.8666666666666666,
+      "avg_F1@10": 0.3592074592074592,
+      "avg_P@20": 0.12,
+      "avg_R@20": 0.9,
+      "avg_F1@20": 0.21031432335780162
+    }
+  },
+  "performance_metrics": {
+    "num_queries": 100,
+    "avg_query_time_ms": 23.767173290252686,
+    "median_query_time_ms": 22.778749465942383,
+    "min_query_time_ms": 14.043092727661133,
+    "max_query_time_ms": 42.887210845947266,
+    "std_query_time_ms": 5.040078081848045,
+    "throughput_qps": 42.07483943452866,
+    "memory_usage_mb": 324.21484375,
+    "index_size_mb": 25.326217651367188
+  },
+  "test_queries_count": 10
+}

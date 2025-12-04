@@ -1,0 +1,97 @@
+{
+  "queries": [
+    {
+      "id": 1,
+      "query": "hong kong stock market",
+      "relevant_docs": [
+        2459,
+        11,
+        566
+      ],
+      "category": "business"
+    },
+    {
+      "id": 2,
+      "query": "cricket match pakistan",
+      "relevant_docs": [
+        2197,
+        1569,
+        2119
+      ],
+      "category": "sports"
+    },
+    {
+      "id": 3,
+      "query": "football premier league",
+      "relevant_docs": [
+        1771
+      ],
+      "category": "sports"
+    },
+    {
+      "id": 4,
+      "query": "oil prices increase",
+      "relevant_docs": [
+        2598,
+        2652,
+        765
+      ],
+      "category": "business"
+    },
+    {
+      "id": 5,
+      "query": "tennis championship",
+      "relevant_docs": [
+        1364,
+        1646,
+        1724
+      ],
+      "category": "sports"
+    },
+    {
+      "id": 6,
+      "query": "stock exchange trading",
+      "relevant_docs": [
+        817,
+        428,
+        2430
+      ],
+      "category": "business"
+    },
+    {
+      "id": 7,
+      "query": "basketball nba",
+      "relevant_docs": [],
+      "category": "sports"
+    },
+    {
+      "id": 8,
+      "query": "economic growth rate",
+      "relevant_docs": [
+        421,
+        656,
+        490
+      ],
+      "category": "business"
+    },
+    {
+      "id": 9,
+      "query": "world cup soccer",
+      "relevant_docs": [
+        1744,
+        1089
+      ],
+      "category": "sports"
+    },
+    {
+      "id": 10,
+      "query": "currency exchange rate",
+      "relevant_docs": [
+        249,
+        2576,
+        255
+      ],
+      "category": "business"
+    }
+  ]
+}
